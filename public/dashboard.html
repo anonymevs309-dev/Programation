@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>لوحة التحكم — PROGRAMMER DZ</title>
+  <meta name="description" content="لوحة تحكم المستخدم الخاصة بمنصة Programmer DZ">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard">
+  <header class="dash-header">
+    <div class="logo">PROGRAMMER <span>DZ</span></div>
+    <nav>
+      <a id="logout" class="btn small">تسجيل الخروج</a>
+    </nav>
+  </header>
+
+  <main class="dash-main">
+    <h1 id="welcome">مرحبا</h1>
+    <section id="admin-panel" class="admin-panel" hidden>
+      <h2>إدارة المستخدمين</h2>
+      <table id="users-table">
+        <thead><tr><th>#</th><th>مستخدم</th><th>دور</th><th>تاريخ الإنشاء</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
